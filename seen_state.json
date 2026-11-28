@@ -70,6 +70,10 @@
       "name": "Pokémon 30th Celebration Poster Collection (1x plagát, 3x booster, 3x promo karta)",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/pokemon-gx-box/19136-pokemon-30th-celebration-greninja-ex-box/": {
+      "name": "Pokémon 30th Celebration Greninja ex Box",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
       "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
       "in_stock": true
@@ -136,10 +140,6 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/19821-pokemon-kusova-japonska-karta-mega-gardevoir-ex-classic-156-103-30th-celebration/": {
       "name": "Pokémon kusová japonská karta Mega Gardevoir EX Classic 156/103 - 30th Celebration",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/19822-pokemon-kusova-japonska-karta-arceus-vstar-classic-164-103-30th-celebration/": {
-      "name": "Pokémon kusová japonská karta Arceus VSTAR Classic 164/103 - 30th Celebration",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1795890049.073978,
-    "ends_at": 1795933249.073978,
+    "started_at": 1795890341.6113503,
+    "ends_at": 1795933541.6113503,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1795890049.073978
+    "last_attempt": 1795890341.6113503
   }
 }
