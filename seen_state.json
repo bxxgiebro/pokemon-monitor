@@ -70,14 +70,6 @@
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Moltres",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19158-pokemon-30th-celebration-day-and-night-mini-tin-zapdos/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Zapdos",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19163-pokemon-30th-celebration-day-and-night-mini-tin-greninja/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Greninja",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/20216-pokemon-aura-seeker-booster-box-japonsky/": {
       "name": "Pokémon Aura Seeker Booster Box - japonský",
       "in_stock": false
@@ -140,6 +132,14 @@
     },
     "https://www.vesely-drak.sk/produkty/boostery/20157-pokemon-gem-pack-vol-7-booster-balicek-cinsky/": {
       "name": "Pokémon Gem Pack Vol. 7 Booster Balíček – čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/19610-pokemon-30th-celebration-booster-box-japonsky/": {
+      "name": "Pokémon 30th Celebration Booster Box – v japončine",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19716-pokemon-30th-celebration-booster-balicek-cinsky/": {
+      "name": "Pokémon 30th Celebration Booster Balíček - čínsky",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1795966538.5856438,
-    "ends_at": 1796009738.5856438,
-    "reserved_credits": 0,
+    "started_at": 1795966858.8085454,
+    "ends_at": 1796010058.8085454,
+    "reserved_credits": 10,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1795966538.5856438
+    "last_attempt": 1795966858.8085454
   }
 }
