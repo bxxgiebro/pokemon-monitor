@@ -62,10 +62,6 @@
     }
   },
   "VeselyDrak": {
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19155-pokemon-30th-celebration-day-and-night-mini-tin-mew/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Mew",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19156-pokemon-30th-celebration-day-and-night-mini-tin-lapras/": {
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Lapras",
       "in_stock": true
@@ -76,18 +72,6 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19158-pokemon-30th-celebration-day-and-night-mini-tin-zapdos/": {
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Zapdos",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19159-pokemon-30th-celebration-day-and-night-mini-tin-umbreon/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Umbreon",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19160-pokemon-30th-celebration-day-and-night-mini-tin-mewtwo/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Mewtwo",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19161-pokemon-30th-celebration-day-and-night-mini-tin-pikachu-a-toxtricity/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Pikachu a Toxtricity",
       "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19163-pokemon-30th-celebration-day-and-night-mini-tin-greninja/": {
@@ -140,6 +124,22 @@
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/20078-pokemon-30th-anniversary-celebration-iridescent-futuristic-gift-box-cinsky/": {
       "name": "Pokémon 30th Anniversary Celebration Iridescent Futuristic Gift Box - čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-album-a4/20082-pokemon-a4-album-na-karty-delta-reign/": {
+      "name": "Pokémon A4 album na karty - Delta Reign",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-krabicky/20107-akrylovy-box-na-japonsky-pokemon-booster-box/": {
+      "name": "Akrylový box na japonský Pokémon Booster box",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/booster-boxy/20156-pokemon-gem-pack-vol-7-booster-box-cinsky/": {
+      "name": "Pokémon Gem Pack Vol. 7 Booster Box – čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/boostery/20157-pokemon-gem-pack-vol-7-booster-balicek-cinsky/": {
+      "name": "Pokémon Gem Pack Vol. 7 Booster Balíček – čínsky",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1795951860.2640846,
-    "ends_at": 1795995060.2640846,
+    "started_at": 1795952148.2378404,
+    "ends_at": 1795995348.2378404,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1795951860.2640846
+    "last_attempt": 1795952148.2378404
   }
 }
