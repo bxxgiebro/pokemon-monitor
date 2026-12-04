@@ -102,6 +102,10 @@
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Greninja",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/booster-boxy/19760-pokemon-30th-celebration-booster-bundle-nariznuta-folie/": {
+      "name": "Pokémon 30th Celebration Booster Bundle – poškodená fólia",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/20216-pokemon-aura-seeker-booster-box-japonsky/": {
       "name": "Pokémon Aura Seeker Booster Box - japonský",
       "in_stock": false
@@ -136,10 +140,6 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-krabicky/19914-pokemon-krabicka-na-karty-lillie-a-clefairy/": {
       "name": "Pokémon krabička na karty - Lillie a Clefairy",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/specialni-sety/19952-pokemon-2026-deck-crafters-collection-meowth-ex/": {
-      "name": "Pokémon 2026 Deck Crafters Collection – Meowth ex",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1796391345.2538288,
-    "ends_at": 1796434545.2538288,
+    "started_at": 1796391658.4025297,
+    "ends_at": 1796434858.4025297,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1796391345.2538288
+    "last_attempt": 1796391658.4025297
   }
 }
