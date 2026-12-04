@@ -66,10 +66,6 @@
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Espeon",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19154-pokemon-30th-celebration-day-and-night-mini-tin-pikachu/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Pikachu",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19155-pokemon-30th-celebration-day-and-night-mini-tin-mew/": {
       "name": "Pokémon 30th Celebration Day and Night Mini Tin - Mew",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/specialni-sety/19952-pokemon-2026-deck-crafters-collection-meowth-ex/": {
       "name": "Pokémon 2026 Deck Crafters Collection – Meowth ex",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-krabicky/19971-ochranny-pet-box-na-pokemon-booster-bundle-10-ks/": {
+      "name": "Ochranný PET box na Pokémon Booster Bundle - 10 ks",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1796402447.4863846,
-    "ends_at": 1796445647.4863846,
+    "started_at": 1796402754.6598685,
+    "ends_at": 1796445954.6598685,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1796402447.4863846
+    "last_attempt": 1796402754.6598685
   }
 }
