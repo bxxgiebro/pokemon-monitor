@@ -94,10 +94,6 @@
       "name": "Pokémon 30th Celebration Sylveon ex Box",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/specialni-sety/19139-pokemon-30th-celebration-2-pack-blister-eevee/": {
-      "name": "Pokémon 30th Celebration 2 Pack Blister - Eevee",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/specialni-sety/19143-pokemon-30th-celebration-binder-collection-album-na-karty-5x-booster/": {
       "name": "Pokémon 30th Celebration Binder Collection (Album na karty + 5x Booster)",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/boostery/20157-pokemon-gem-pack-vol-7-booster-balicek-cinsky/": {
       "name": "Pokémon Gem Pack Vol. 7 Booster Balíček – čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/19610-pokemon-30th-celebration-booster-box-japonsky/": {
+      "name": "Pokémon 30th Celebration Booster Box – v japončine",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1796527863.431124,
-    "ends_at": 1796571063.431124,
+    "started_at": 1796528142.0800216,
+    "ends_at": 1796571342.0800216,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1796527863.431124
+    "last_attempt": 1796528142.0800216
   }
 }
