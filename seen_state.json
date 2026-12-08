@@ -64,7 +64,7 @@
   "VeselyDrak": {
     "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/20216-pokemon-aura-seeker-booster-box-japonsky/": {
       "name": "Pokémon Aura Seeker Booster Box - japonský",
-      "in_stock": false
+      "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/booster-boxy/20317-pokemon-collect-151-gathering-booster-box-cinsky/": {
       "name": "Pokémon Collect 151 Gathering Booster Box – čínsky",
@@ -74,12 +74,20 @@
       "name": "Pokémon Collect 151 Gathering Booster Balíček – čínsky",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/pokemon-gx-box/19137-pokemon-30th-celebration-sylveon-ex-box/": {
+      "name": "Pokémon 30th Celebration Sylveon ex Box",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
       "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
       "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19744-pokemon-30th-celebration-coin-set-cinsky/": {
       "name": "Pokémon 30th Celebration Coin Set – čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-alba/19913-pokemon-a4-album-na-360-karet-pro-binder-lillie-a-clefairy/": {
+      "name": "Pokémon album A4 na 360 kariet PRO Binder – Lillie a Clefairy",
       "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/pokemon-krabicky/19914-pokemon-krabicka-na-karty-lillie-a-clefairy/": {
@@ -100,6 +108,10 @@
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/20078-pokemon-30th-anniversary-celebration-iridescent-futuristic-gift-box-cinsky/": {
       "name": "Pokémon 30th Anniversary Celebration Iridescent Futuristic Gift Box - čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-album-a4/20082-pokemon-a4-album-na-karty-delta-reign/": {
+      "name": "Pokémon A4 album na karty - Delta Reign",
       "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/pokemon-krabicky/20107-akrylovy-box-na-japonsky-pokemon-booster-box/": {
@@ -128,18 +140,6 @@
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19722-pokemon-30th-celebration-umbreon-ex-deluxe-deck-cinsky/": {
       "name": "Pokémon 30th Celebration Umbreon ex Deluxe Deck – čínsky",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/19818-pokemon-kusova-japonska-karta-raikou-classic-162-103-30th-celebration/": {
-      "name": "Pokémon kusová japonská karta Raikou Classic 162/103 - 30th Celebration",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/19819-pokemon-kusova-japonska-karta-buzzwole-gx-classic-159-103-30th-celebration/": {
-      "name": "Pokémon kusová japonská karta Buzzwole GX Classic 159/103 - 30th Celebration",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/19822-pokemon-kusova-japonska-karta-arceus-vstar-classic-164-103-30th-celebration/": {
-      "name": "Pokémon kusová japonská karta Arceus VSTAR Classic 164/103 - 30th Celebration",
       "in_stock": true
     }
   },
