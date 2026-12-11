@@ -64,7 +64,7 @@
   "VeselyDrak": {
     "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/20216-pokemon-aura-seeker-booster-box-japonsky/": {
       "name": "Pokémon Aura Seeker Booster Box - japonský",
-      "in_stock": true
+      "in_stock": false
     },
     "https://www.vesely-drak.sk/produkty/booster-boxy/20317-pokemon-collect-151-gathering-booster-box-cinsky/": {
       "name": "Pokémon Collect 151 Gathering Booster Box – čínsky",
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1796980247.4949944,
-    "ends_at": 1797023447.4949944,
+    "started_at": 1796980549.7124925,
+    "ends_at": 1797023749.7124925,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1796980247.4949944
+    "last_attempt": 1796980549.7124925
   }
 }
