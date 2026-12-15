@@ -178,6 +178,14 @@
       "name": "Pokémon – Battle Academy",
       "in_stock": true
     },
+    "https://www.dracik.sk/pokemon-tcg-mega-venusaur-ex-premium-collection/": {
+      "name": "Pokémon TCG: Mega Venusaur ex Premium Collection",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-snorlax-ex-blissey-ex-special-collection/": {
+      "name": "Pokemon TCG: Snorlax ex & Blissey ex Special Collection",
+      "in_stock": true
+    },
     "https://www.dracik.sk/pokemon-tcg-sv09-journey-together/": {
       "name": "Pokémon TCG: SV09 Journey Together",
       "in_stock": true
@@ -287,11 +295,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1797310884.6283133,
-    "ends_at": 1797354084.6283133,
+    "started_at": 1797311145.7965553,
+    "ends_at": 1797354345.7965553,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1797310884.6283133
+    "last_attempt": 1797311145.7965553
   }
 }
