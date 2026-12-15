@@ -177,6 +177,30 @@
     "https://www.dracik.sk/89pci85599/": {
       "name": "Pokémon – Battle Academy",
       "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-mega-venusaur-ex-premium-collection/": {
+      "name": "Pokémon TCG: Mega Venusaur ex Premium Collection",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-snorlax-ex-blissey-ex-special-collection/": {
+      "name": "Pokemon TCG: Snorlax ex & Blissey ex Special Collection",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-sv09-journey-together/": {
+      "name": "Pokémon TCG: SV09 Journey Together",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-poke-ball-tin-2025/": {
+      "name": "Pokémon TCG: Poké Ball Tin 2025",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-mini-album/": {
+      "name": "Pokémon - Mini Album",
+      "in_stock": true
+    },
+    "https://www.dracik.sk/pokemon-tcg-paldea-adventure-chest/": {
+      "name": "Pokémon TCG: Paldea Adventure Chest",
+      "in_stock": true
     }
   },
   "Alza": {
@@ -279,11 +303,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1797307548.1550193,
-    "ends_at": 1797350748.1550193,
+    "started_at": 1797307866.6341937,
+    "ends_at": 1797351066.6341937,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1797307548.1550193
+    "last_attempt": 1797307866.6341937
   }
 }
