@@ -178,6 +178,10 @@
       "name": "Pokémon – Battle Academy",
       "in_stock": true
     },
+    "https://www.dracik.sk/pokemon-tcg-me02-phantasmal-flames-booster/": {
+      "name": "Pokémon TCG: ME02 Phantasmal Flames – Booster",
+      "in_stock": true
+    },
     "https://www.dracik.sk/pokemon-tcg-sv09-journey-together/": {
       "name": "Pokémon TCG: SV09 Journey Together",
       "in_stock": true
@@ -283,11 +287,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1797393936.0262833,
-    "ends_at": 1797437136.0262833,
+    "started_at": 1797394247.1445925,
+    "ends_at": 1797437447.1445925,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1797393936.0262833
+    "last_attempt": 1797394247.1445925
   }
 }
