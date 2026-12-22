@@ -62,10 +62,6 @@
     }
   },
   "VeselyDrak": {
-    "https://www.vesely-drak.sk/produkty/pokemon-plechovky/19155-pokemon-30th-celebration-day-and-night-mini-tin-mew/": {
-      "name": "Pokémon 30th Celebration Day and Night Mini Tin - Mew",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/boostery/20318-pokemon-collect-151-gathering-booster-balicek-cinsky/": {
       "name": "Pokémon Collect 151 Gathering Booster Balíček – čínsky",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20427-pokemon-kusova-japonska-karta-sigilyph-ex-sar-109-078-aura-seeker/": {
       "name": "Pokémon kusová japonská karta Sigilyph ex SAR 109/078 - Aura Seeker",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
+      "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1797955851.4279015,
-    "ends_at": 1797999051.4279015,
+    "started_at": 1797956146.0629306,
+    "ends_at": 1797999346.0629306,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1797955851.4279015
+    "last_attempt": 1797956146.0629306
   }
 }
