@@ -86,10 +86,6 @@
       "name": "Pokémon kusová japonská karta Bellsprout AR 079/078 - Aura Seeker",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20407-pokemon-kusova-japonska-karta-ninetales-ar-080-078-aura-seeker/": {
-      "name": "Pokémon kusová japonská karta Ninetales AR 080/078 - Aura Seeker",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20408-pokemon-kusova-japonska-karta-buizel-ar-082-078-aura-seeker/": {
       "name": "Pokémon kusová japonská karta Buizel AR 082/078 - Aura Seeker",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20421-pokemon-kusova-japonska-karta-mega-garchomp-z-ex-sr-098-078-aura-seeker/": {
       "name": "Pokémon kusová japonská karta Mega Garchomp Z ex SR 098/078 - Aura Seeker",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20427-pokemon-kusova-japonska-karta-sigilyph-ex-sar-109-078-aura-seeker/": {
+      "name": "Pokémon kusová japonská karta Sigilyph ex SAR 109/078 - Aura Seeker",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798051544.64906,
-    "ends_at": 1798094744.64906,
-    "reserved_credits": 0,
+    "started_at": 1798051865.1360974,
+    "ends_at": 1798095065.1360974,
+    "reserved_credits": 10,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798051544.64906
+    "last_attempt": 1798051865.1360974
   }
 }
