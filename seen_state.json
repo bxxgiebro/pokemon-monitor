@@ -70,10 +70,6 @@
       "name": "Pokémon Aura Seeker Booster Balíček - japonský",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/boostery/20318-pokemon-collect-151-gathering-booster-balicek-cinsky/": {
-      "name": "Pokémon Collect 151 Gathering Booster Balíček – čínsky",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/obaly-na-pokemon/20396-pokemon-obaly-na-karty-lillie-and-clefairy-65-ks/": {
       "name": "Pokémon obaly na karty Lillie and Clefairy - 65 ks",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20427-pokemon-kusova-japonska-karta-sigilyph-ex-sar-109-078-aura-seeker/": {
       "name": "Pokémon kusová japonská karta Sigilyph ex SAR 109/078 - Aura Seeker",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
+      "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798191338.8621013,
-    "ends_at": 1798234538.8621013,
+    "started_at": 1798191651.2857842,
+    "ends_at": 1798234851.2857842,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798191338.8621013
+    "last_attempt": 1798191651.2857842
   }
 }
