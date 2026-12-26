@@ -134,12 +134,12 @@
       "name": "Pokémon kusová japonská karta Mega Garchomp Z ex SR 098/078 - Aura Seeker",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20427-pokemon-kusova-japonska-karta-sigilyph-ex-sar-109-078-aura-seeker/": {
-      "name": "Pokémon kusová japonská karta Sigilyph ex SAR 109/078 - Aura Seeker",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
       "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19744-pokemon-30th-celebration-coin-set-cinsky/": {
+      "name": "Pokémon 30th Celebration Coin Set – čínsky",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798310448.3983343,
-    "ends_at": 1798353648.3983343,
+    "started_at": 1798310748.3325584,
+    "ends_at": 1798353948.3325584,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798310448.3983343
+    "last_attempt": 1798310748.3325584
   }
 }
