@@ -62,10 +62,6 @@
     }
   },
   "VeselyDrak": {
-    "https://www.vesely-drak.sk/produkty/japonske-pokemon-karty-booster-box/20216-pokemon-aura-seeker-booster-box-japonsky/": {
-      "name": "Pokémon Aura Seeker Booster Box - japonský",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/20217-pokemon-aura-seeker-booster-balicek-japonsky/": {
       "name": "Pokémon Aura Seeker Booster Balíček - japonský",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19744-pokemon-30th-celebration-coin-set-cinsky/": {
       "name": "Pokémon 30th Celebration Coin Set – čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19745-pokemon-30th-celebration-pikachu-dream-painting-figure-blind-box-cinsky/": {
+      "name": "Pokémon 30th Celebration Pikachu Dream Painting Figure Blind Box - čínsky",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798415152.2301283,
-    "ends_at": 1798458352.2301283,
+    "started_at": 1798415447.4146447,
+    "ends_at": 1798458647.4146447,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798415152.2301283
+    "last_attempt": 1798415447.4146447
   }
 }
