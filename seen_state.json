@@ -130,16 +130,16 @@
       "name": "Pokémon kusová japonská karta Mega Garchomp Z ex SR 098/078 - Aura Seeker",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/specialni-sety/20459-2026-super-break-pokestars-edition-series-3-mystery-box/": {
+      "name": "2026 Super Break PokeStars Edition Series 3 - Mystery box",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
       "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
       "in_stock": true
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19744-pokemon-30th-celebration-coin-set-cinsky/": {
       "name": "Pokémon 30th Celebration Coin Set – čínsky",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19745-pokemon-30th-celebration-pikachu-dream-painting-figure-blind-box-cinsky/": {
-      "name": "Pokémon 30th Celebration Pikachu Dream Painting Figure Blind Box - čínsky",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798615246.7299082,
-    "ends_at": 1798658446.7299082,
+    "started_at": 1798615543.7266653,
+    "ends_at": 1798658743.7266653,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798615246.7299082
+    "last_attempt": 1798615543.7266653
   }
 }
