@@ -122,10 +122,6 @@
       "name": "Pokémon kusová japonská karta Togedemaru ex SR 097/078 - Aura Seeker",
       "in_stock": true
     },
-    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20421-pokemon-kusova-japonska-karta-mega-garchomp-z-ex-sr-098-078-aura-seeker/": {
-      "name": "Pokémon kusová japonská karta Mega Garchomp Z ex SR 098/078 - Aura Seeker",
-      "in_stock": true
-    },
     "https://www.vesely-drak.sk/produkty/specialni-sety/20459-2026-super-break-pokestars-edition-series-3-mystery-box/": {
       "name": "2026 Super Break PokeStars Edition Series 3 - Mystery box",
       "in_stock": true
@@ -140,6 +136,10 @@
     },
     "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19745-pokemon-30th-celebration-pikachu-dream-painting-figure-blind-box-cinsky/": {
       "name": "Pokémon 30th Celebration Pikachu Dream Painting Figure Blind Box - čínsky",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-alba/19913-pokemon-a4-album-na-360-karet-pro-binder-lillie-a-clefairy/": {
+      "name": "Pokémon album A4 na 360 kariet PRO Binder – Lillie a Clefairy",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798835465.7785277,
-    "ends_at": 1798878665.7785277,
+    "started_at": 1798835737.6939545,
+    "ends_at": 1798878937.6939545,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798835465.7785277
+    "last_attempt": 1798835737.6939545
   }
 }
