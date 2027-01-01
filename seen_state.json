@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798837842.473358,
-    "ends_at": 1798881042.473358,
+    "started_at": 1798838138.8442788,
+    "ends_at": 1798881338.8442788,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798837842.473358
+    "last_attempt": 1798838138.8442788
   }
 }
