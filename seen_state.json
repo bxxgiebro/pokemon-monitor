@@ -98,6 +98,10 @@
       "name": "Pokémon kusová japonská karta Glimmet AR 088/078 - Aura Seeker",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20414-pokemon-kusova-japonska-karta-persian-ar-089-078-aura-seeker/": {
+      "name": "Pokémon kusová japonská karta Persian AR 089/078 - Aura Seeker",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20415-pokemon-kusova-japonska-karta-regigigas-ar-090-078-aura-seeker/": {
       "name": "Pokémon kusová japonská karta Regigigas AR 090/078 - Aura Seeker",
       "in_stock": true
@@ -122,24 +126,20 @@
       "name": "Pokémon kusová japonská karta Togedemaru ex SR 097/078 - Aura Seeker",
       "in_stock": true
     },
+    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20422-pokemon-kusova-japonska-karta-blastoise-ar-081-078-aura-seeker/": {
+      "name": "Pokémon kusová japonská karta Blastoise AR 081/078 - Aura Seeker",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20423-pokemon-kusova-japonska-karta-riolu-ar-085-078-aura-seeker/": {
+      "name": "Pokémon kusová japonská karta Riolu AR 085/078 - Aura Seeker",
+      "in_stock": true
+    },
+    "https://www.vesely-drak.sk/produkty/pokemon-kusove-karty-a-herni-prislusenstvi/20424-pokemon-kusova-japonska-karta-sceptile-ex-sr-091-078-aura-seeker/": {
+      "name": "Pokémon kusová japonská karta Sceptile ex SR 091/078 - Aura Seeker",
+      "in_stock": true
+    },
     "https://www.vesely-drak.sk/produkty/specialni-sety/20459-2026-super-break-pokestars-edition-series-3-mystery-box/": {
       "name": "2026 Super Break PokeStars Edition Series 3 - Mystery box",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/japonske-karty-pokemon-boostery/19611-pokemon-30th-celebration-booster-balicek-japonsky/": {
-      "name": "Pokémon 30th Celebration Booster Balíček – v japončine",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19744-pokemon-30th-celebration-coin-set-cinsky/": {
-      "name": "Pokémon 30th Celebration Coin Set – čínsky",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/cinske-pokemon-karty/19745-pokemon-30th-celebration-pikachu-dream-painting-figure-blind-box-cinsky/": {
-      "name": "Pokémon 30th Celebration Pikachu Dream Painting Figure Blind Box - čínsky",
-      "in_stock": true
-    },
-    "https://www.vesely-drak.sk/produkty/pokemon-alba/19913-pokemon-a4-album-na-360-karet-pro-binder-lillie-a-clefairy/": {
-      "name": "Pokémon album A4 na 360 kariet PRO Binder – Lillie a Clefairy",
       "in_stock": true
     }
   },
@@ -279,11 +279,11 @@
   },
   "_alza_last_check": 1789335147.9111025,
   "_alza_session": {
-    "started_at": 1798887651.5926983,
-    "ends_at": 1798930851.5926983,
+    "started_at": 1798887946.7533555,
+    "ends_at": 1798931146.7533555,
     "reserved_credits": 0,
     "requests": 1,
     "target_url": "https://www.alza.sk/hracky/pokemon-karty/18879069.htm",
-    "last_attempt": 1798887651.5926983
+    "last_attempt": 1798887946.7533555
   }
 }
